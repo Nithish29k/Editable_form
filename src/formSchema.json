@@ -1,0 +1,29 @@
+{
+    "title": "Job Application Form",
+    "fields": [
+      {
+        "label": "Full Name",
+        "type": "text",
+        "name": "fullName",
+        "required": true
+      },
+      {
+        "label": "Email",
+        "type": "email",
+        "name": "email",
+        "required": true
+      },
+      {
+        "label": "Resume",
+        "type": "file",
+        "name": "resume"
+      },
+      {
+        "label": "Experience Level",
+        "type": "select",
+        "name": "experience",
+        "options": ["Fresher", "1-3 Years", "3+ Years"]
+      }
+    ]
+  }
+  
